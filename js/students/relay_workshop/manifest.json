@@ -1,0 +1,15 @@
+{
+  "id": "relay_workshop",
+  "name": "Relay Workshop",
+  "author": "Class starter",
+  "description": "Restore power by pairing numbered cells.",
+  "iconColor": "purple",
+  "position": {
+    "x": 672,
+    "y": 448
+  },
+  "width": 32,
+  "height": 32,
+  "levelId": "relay_board",
+  "rewardId": "relay_charge"
+}
