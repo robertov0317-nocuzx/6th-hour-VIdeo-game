@@ -9,7 +9,7 @@ if (!exportedPack) {
 sceneManager.register(standaloneMenu);
 // Keep the existing error fallback usable without shipping a class map scene.
 sceneManager.scenes.overworld = standaloneMenu;
-sceneManager.register(relayScene);
+sceneManager.register(platformerScene);
 sceneManager.register(topdownScene);
 sceneManager.register(arenaScene);
 sceneManager.register(sportsScene);

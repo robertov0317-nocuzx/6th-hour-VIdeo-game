@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "engineVersion": "2.14.0",
+  "packId": "relay_workshop",
+  "levelId": "relay_board",
+  "mode": "platformer",
+  "files": [
+    "index.html",
+    "engine.js",
+    "scenes.js",
+    "start.js",
+    "js/students/relay_workshop/pack.js",
+    "js/students/relay_workshop/manifest.json",
+    "export-manifest.json"
+  ]
+}
